@@ -1,3 +1,10 @@
 spring:
   application:
     name: freelancetask
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mydb
+    username: postgres
+    password: secret
+  jpa:
+    hibernate:
+      ddl-auto: update
